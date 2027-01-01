@@ -2,9 +2,11 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// Merge sort: Divide and Sort
+// Quick sort: Can be sort into ascending and descending , Divide and Conquer
+// Pick a pivot and place it in its correct position in a sorted array
 // Time Complexity: O(N * log2N)
-// Space Complexity: O(N)
+// Space Complexity: O(1)
+// Quick Sort > bettr > Merge Sort
 
 void merge(vector<int> &arr, int low, int mid, int high) {
     vector<int> temp;
